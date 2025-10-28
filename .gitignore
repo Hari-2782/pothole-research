@@ -1,0 +1,142 @@
+# .gitignore for d:/research
+# Ignore Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# JetBrains / PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# pyenv
+.python-version
+
+# Spyder
+.spyderproject
+.spyproject
+
+# MyPy
+.mypy_cache/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Large model/checkpoint files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+*.tflite
+*.onnx
+
+# Archives and large bundles
+*.zip
+*.tar.gz
+*.tar
+*.gz
+
+# Dataset and project output directories (adjust if you keep data in repo)
+# Ignore full dataset folder to avoid committing large data by accident
+pothole_dataset_v8/
+
+# Project-specific outputs and model folders
+pothole-detection/data/
+pothole-detection/models/
+pothole-detection/outputs/
+pothole-detection/runs/
+
+# Notebook and model files that are often large or generated during training
+pothole-detection/*.pt
+pothole-detection/*.pth
+pothole-detection/*.onnx
+
+# If you keep test/temporary images or exports outside repo, ignore them too
+outputs/
+export/
+
+# Image and video files (common formats). Remove these lines if you want to track some images/videos.
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.heic
+
+# Video formats
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.mpeg
+*.mpg
+*.3gp
+*.m4v
+
+# Ignore common dataset media folders at any depth (images/ videos/ frames/). Remove if you track these folders.
+**/images/
+**/videos/
+**/frames/
+**/exports/
+
+# Local IDE/OS settings
+.vscode/*
+.idea/*
+
+# End of .gitignore
